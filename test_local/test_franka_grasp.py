@@ -20,8 +20,7 @@ cfwarp = None
 mjwarp = None
 WARP_IMPORT_ERROR = None
 
-
-MODEL_PATH = "benchmark/franka_cube_grasp/scene.xml"
+MODEL_PATH = "../benchmark/franka_cube_grasp/scene.xml"
 ARM_DOF = 7
 OPEN_GRIPPER = 0.04
 CLOSED_GRIPPER = 0.014
@@ -58,16 +57,16 @@ def _joint_limits(model: mujoco.MjModel) -> tuple[np.ndarray, np.ndarray]:
 
 
 def solve_position_ik(
-    model: mujoco.MjModel,
-    seed_qpos: np.ndarray,
-    target_pos: np.ndarray,
-    cube_qpos: np.ndarray,
-    *,
-    site_name: str = "gripper",
-    max_steps: int = 250,
-    step_scale: float = 0.7,
-    damping: float = 1e-4,
-    tol: float = 1e-5,
+        model: mujoco.MjModel,
+        seed_qpos: np.ndarray,
+        target_pos: np.ndarray,
+        cube_qpos: np.ndarray,
+        *,
+        site_name: str = "gripper",
+        max_steps: int = 250,
+        step_scale: float = 0.7,
+        damping: float = 1e-4,
+        tol: float = 1e-5,
 ) -> np.ndarray:
     """Damped least-squares IK for the Panda arm only."""
     data = mujoco.MjData(model)
@@ -138,7 +137,8 @@ def _import_warp_backends() -> tuple[object, object, object]:
     try:
         import warp as wp_mod
         import comfree_warp as cfwarp_mod
-        from comfree_warp import mujoco_warp as mjwarp_mod
+        # from comfree_warp import mujoco_warp as mjwarp_mod
+        import mujoco_warp as mjwarp_mod
     except Exception as exc:  # pragma: no cover - depends on local runtime
         WARP_IMPORT_ERROR = exc
         raise RuntimeError(f"warp backend imports failed: {exc}") from exc
@@ -150,15 +150,15 @@ def _import_warp_backends() -> tuple[object, object, object]:
 
 
 def make_backend(
-    engine: str,
-    model: mujoco.MjModel,
-    data: mujoco.MjData,
-    *,
-    nworld: int,
-    nconmax: int,
-    njmax: int,
-    stiffness: float,
-    damping: float,
+        engine: str,
+        model: mujoco.MjModel,
+        data: mujoco.MjData,
+        *,
+        nworld: int,
+        nconmax: int,
+        njmax: int,
+        stiffness: float,
+        damping: float,
 ):
     if engine == "mujoco":
         return None, None, None
@@ -185,10 +185,10 @@ def make_backend(
 
 
 def sync_backend_from_mujoco(
-    engine: str,
-    model: mujoco.MjModel,
-    data: mujoco.MjData,
-    backend_data,
+        engine: str,
+        model: mujoco.MjModel,
+        data: mujoco.MjData,
+        backend_data,
 ) -> None:
     if engine == "mujoco":
         return
@@ -196,19 +196,21 @@ def sync_backend_from_mujoco(
     wp_mod, _, _ = _import_warp_backends()
     wp_mod.copy(backend_data.ctrl, wp_mod.array([data.ctrl.astype(np.float32)]))
     wp_mod.copy(backend_data.act, wp_mod.array([data.act.astype(np.float32)]))
-    wp_mod.copy(backend_data.xfrc_applied, wp_mod.array([data.xfrc_applied.astype(np.float32)]))
+    wp_mod.copy(backend_data.xfrc_applied, wp_mod.array(data.xfrc_applied,
+                                                        dtype=wp_mod.spatial_vector,
+                                                        device=backend_data.xfrc_applied.device))
     wp_mod.copy(backend_data.qpos, wp_mod.array([data.qpos.astype(np.float32)]))
     wp_mod.copy(backend_data.qvel, wp_mod.array([data.qvel.astype(np.float32)]))
     wp_mod.copy(backend_data.time, wp_mod.array([data.time], dtype=wp.float32))
 
 
 def step_backend(
-    engine: str,
-    model: mujoco.MjModel,
-    data: mujoco.MjData,
-    backend_model,
-    backend_data,
-    step_fn,
+        engine: str,
+        model: mujoco.MjModel,
+        data: mujoco.MjData,
+        backend_model,
+        backend_data,
+        step_fn,
 ) -> None:
     if engine == "mujoco":
         mujoco.mj_step(model, data)
@@ -222,14 +224,14 @@ def step_backend(
 
 
 def run_grasp_trial(
-    *,
-    engine: str,
-    steps_scale: float,
-    nworld: int,
-    nconmax: int,
-    njmax: int,
-    stiffness: float,
-    damping: float,
+        *,
+        engine: str,
+        steps_scale: float,
+        nworld: int,
+        nconmax: int,
+        njmax: int,
+        stiffness: float,
+        damping: float,
 ) -> dict[str, float]:
     model = mujoco.MjModel.from_xml_path(MODEL_PATH)
     data = mujoco.MjData(model)

@@ -29,7 +29,8 @@ classifiers = [
 dependencies = [
     "numpy>=1.20.0",
     "warp-lang>=1.12",
-    "mujoco==3.6.0",
+    "mujoco",
+    "mujoco-warp"
 ]
 
 [project.optional-dependencies]

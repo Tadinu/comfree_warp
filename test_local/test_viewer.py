@@ -2,11 +2,10 @@ import mujoco
 import mujoco.viewer
 import numpy as np
 import warp as wp
-import comfree_warp.mujoco_warp as mjwarp
+import mujoco_warp as mjwarp
 import comfree_warp as cfwarp
 
 import time
-
 
 # MJC = 0; MJWARP = 1; COMFREE_WARP = 2
 engine = 2
@@ -54,7 +53,7 @@ if engine != 0:
     else:
         # Check if comfree_stiffness_val is defined, if not, set a default.
         # This makes the stiffness value explicit.
-        comfree_stiffness_vec = 0.1 # Default stiffness value
+        comfree_stiffness_vec = 0.1  # Default stiffness value
         comfree_damping_vec = 0.001  # Default damping value
 
         m = cfwarp.put_model(mjm, comfree_stiffness=comfree_stiffness_vec, comfree_damping=comfree_damping_vec)
@@ -72,10 +71,9 @@ if engine != 0:
 else:
     print("Running MJC...")
 
-
 time.sleep(0.5)
 
-while step_counter<10000:        
+while step_counter < 10000:
     if engine == 0:
         start = time.time()
         mujoco.mj_step(mjm, mjd)

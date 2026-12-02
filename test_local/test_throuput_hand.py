@@ -14,20 +14,21 @@ import mujoco.viewer
 import numpy as np
 import warp as wp
 import comfree_warp as cfwarp
-from comfree_warp import mujoco_warp as mjwarp
+import mujoco_warp as mjwarp
 
 wp.set_device("cuda:0")
 
+
 def run_hand_test(
-    num_steps=1000,
-    nworld=1024,
-    engine=2,
-    model_path="benchmark/test_data/allegro/env_allegro_cube.xml",
-    nconmax=64,
-    njmax=1000,
-    contact_stiffness=0.1,
-    contact_damping=0.001,
-    qvel_noise_std=1e-3,
+        num_steps=1000,
+        nworld=1024,
+        engine=2,
+        model_path="../benchmark/test_data/allegro/env_allegro_cube.xml",
+        nconmax=64,
+        njmax=1000,
+        contact_stiffness=0.1,
+        contact_damping=0.001,
+        qvel_noise_std=1e-3,
 ):
     # engine: 1 = mjwarp, 2 = comfree_warp
     engine_name = "MJWARP" if engine == 1 else "COMFREE_WARP"
@@ -41,7 +42,7 @@ def run_hand_test(
         mjd.qpos[:] = keyframe.qpos
         mjd.qvel[:] = keyframe.qvel
         mjd.ctrl[:] = keyframe.ctrl
-    
+
     ref_ctrl = mjd.ctrl.copy()
 
     print(f"Engine: {engine_name}")
@@ -92,7 +93,7 @@ def run_hand_test(
                 new_ctrl = (ref_ctrl + ctrl_perturbation).astype(np.float32)
                 ctrl_array = np.tile(new_ctrl, (nworld, 1)).astype(np.float32)
                 wp.copy(d.ctrl, wp.array(ctrl_array, dtype=wp.float32))
-            
+
             t0 = time.perf_counter()
             wp.capture_launch(graph)
             wp.synchronize()
@@ -104,33 +105,33 @@ def run_hand_test(
     finally:
         viewer.close()
 
-    return np.array(steps_data , dtype=np.float64)
+    return np.array(steps_data, dtype=np.float64)
 
 
 if __name__ == "__main__":
     steps = 1000
-    model = "benchmark/test_data/allegro/env_allegro_cube.xml"
+    model = "../benchmark/test_data/allegro/env_allegro_cube.xml"
     nconmax = 64
     njmax = 1000
     stiffness = 0.1
     damping = 0.001
-    
+
     # nworlds = [256, 512, 1024, 2048, 4096]
     nworlds = [256]
     engines = [1, 2]  # 1 = mjwarp, 2 = comfree_warp
     engine_names = {1: "mjwarp", 2: "comfree_warp"}
-    
+
     results = {}
-    
+
     for engine in engines:
         engine_name = engine_names[engine]
         results[engine_name] = {}
-        
+
         for nworld in nworlds:
-            print(f"\n{'='*60}")
+            print(f"\n{'=' * 60}")
             print(f"Testing {engine_name} with nworld={nworld}")
-            print(f"{'='*60}")
-            
+            print(f"{'=' * 60}")
+
             try:
                 dts = run_hand_test(
                     num_steps=steps,
@@ -142,11 +143,11 @@ if __name__ == "__main__":
                     contact_stiffness=stiffness,
                     contact_damping=damping,
                 )
-                
+
                 throughput = 1 / dts * nworld
                 warmup_steps = 50
                 throughput_stats = throughput[warmup_steps:]
-                
+
                 stats = {
                     "nworld": nworld,
                     "num_steps": steps,
@@ -156,15 +157,13 @@ if __name__ == "__main__":
                     "max_throughput": float(throughput_stats.max()),
                     "mean_step_time_ms": float((1 / throughput_stats).mean() * 1000),
                 }
-                
+
                 results[engine_name][nworld] = stats
-                
+
                 print(f"Mean throughput: {stats['mean_throughput']:.2e} steps/sec")
                 print(f"Std throughput: {stats['std_throughput']:.2e}")
                 print(f"Mean step time: {stats['mean_step_time_ms']:.4f} ms")
-                
+
             except Exception as e:
                 print(f"Error: {e}")
                 results[engine_name][nworld] = {"error": str(e)}
-    
-    
