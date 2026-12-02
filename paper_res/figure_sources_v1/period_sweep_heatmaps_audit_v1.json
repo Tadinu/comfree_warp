@@ -1,0 +1,1269 @@
+{
+  "sync": {
+    "rows": 1194,
+    "models": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6"
+    ],
+    "periods": [
+      16.0,
+      24.0,
+      32.0,
+      40.0,
+      48.0,
+      56.0,
+      64.0,
+      72.0,
+      80.0,
+      88.0,
+      96.0,
+      104.0,
+      112.0,
+      120.0,
+      128.0
+    ],
+    "per_model": {
+      "M1": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 57.17077024608362,
+          "control_dt_ms": 16.0,
+          "control_hz": 62.5,
+          "horizon_s": 0.384,
+          "horizon_steps": 24.0,
+          "running_mean": 50.64580686600482,
+          "terminal_mean": 155.04522094726562,
+          "running_se": 0.44152610152338895,
+          "terminal_se": 1.8722407948427764,
+          "avg_mean": 52.329668383444506,
+          "avg_se": 0.42268993671439253,
+          "avg_lo": 51.373477315463326,
+          "avg_hi": 53.28585945142569,
+          "file": "cl_M1_onM5_T0.1_meancost_dt16_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 1.201082776336822,
+        "independent_component_se": 0.43015248802987616,
+        "auc_hz_s": 8.564582639582639,
+        "boundary_edge_auc_hz_s": 9.556670429061045,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.512,
+            "drawn_boundary_edge_s": 0.5724334022399462
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.48,
+            "drawn_boundary_edge_s": 0.5366563145999496
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.448,
+            "drawn_boundary_edge_s": 0.5008792269599529
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.416,
+            "drawn_boundary_edge_s": 0.46510213931995625
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.384,
+            "drawn_boundary_edge_s": 0.42932505167995966
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.352,
+            "drawn_boundary_edge_s": 0.39354796403996295
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.35777087639996635
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.288,
+            "drawn_boundary_edge_s": 0.3219937887599697
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.256,
+            "drawn_boundary_edge_s": 0.2862167011199731
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.224,
+            "drawn_boundary_edge_s": 0.2504396134799764
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.192,
+            "drawn_boundary_edge_s": 0.2146625258399798
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.16,
+            "drawn_boundary_edge_s": 0.17888543819998315
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.128,
+            "drawn_boundary_edge_s": 0.14310835055998652
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.096,
+            "drawn_boundary_edge_s": 0.10733126291998991
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.08,
+            "drawn_boundary_edge_s": 0.08763560920082657
+          }
+        ]
+      },
+      "M2": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 56.03890190124512,
+          "control_dt_ms": 16.0,
+          "control_hz": 62.5,
+          "horizon_s": 0.64,
+          "horizon_steps": 40.0,
+          "running_mean": 49.35479736328125,
+          "terminal_mean": 156.30046997070312,
+          "running_se": 0.06592174073954092,
+          "terminal_se": 0.7284625304940444,
+          "avg_mean": 51.079727566626765,
+          "avg_se": 0.06579028333483851,
+          "avg_lo": 50.930899605938336,
+          "avg_hi": 51.228555527315194,
+          "file": "cl_M2_onM5_T0.1_meancost_dt16_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.2427985500724006,
+        "independent_component_se": 0.07676146942785747,
+        "auc_hz_s": 13.405207292707292,
+        "boundary_edge_auc_hz_s": 14.44655700977344,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.768,
+            "drawn_boundary_edge_s": 0.8295348093962062
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.72,
+            "drawn_boundary_edge_s": 0.8313843876330611
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.672,
+            "drawn_boundary_edge_s": 0.7258429582216804
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.624,
+            "drawn_boundary_edge_s": 0.6739970326344175
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.576,
+            "drawn_boundary_edge_s": 0.6221511070471546
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.528,
+            "drawn_boundary_edge_s": 0.5703051814598917
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.48,
+            "drawn_boundary_edge_s": 0.5184592558726289
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.432,
+            "drawn_boundary_edge_s": 0.46661333028536595
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.384,
+            "drawn_boundary_edge_s": 0.4147674046981031
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.336,
+            "drawn_boundary_edge_s": 0.36292147911084016
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.288,
+            "drawn_boundary_edge_s": 0.3110755535235773
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.24,
+            "drawn_boundary_edge_s": 0.25922962793631443
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.224,
+            "drawn_boundary_edge_s": 0.23946607275353224
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.168,
+            "drawn_boundary_edge_s": 0.1795995545651492
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.112,
+            "drawn_boundary_edge_s": 0.11973303637676612
+          }
+        ]
+      },
+      "M6": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 56.06243559649734,
+          "control_dt_ms": 16.0,
+          "control_hz": 62.5,
+          "horizon_s": 0.384,
+          "horizon_steps": 24.0,
+          "running_mean": 49.53274960127033,
+          "terminal_mean": 154.00772552490236,
+          "running_se": 0.08631303851805346,
+          "terminal_se": 0.8107642964812625,
+          "avg_mean": 51.21782985810311,
+          "avg_se": 0.07905601311752283,
+          "avg_lo": 51.03899273176704,
+          "avg_hi": 51.39666698443918,
+          "file": "cl_M6_onM5_T0.1_meancost_dt16_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.2976800709702232,
+        "independent_component_se": 0.09547527869550568,
+        "auc_hz_s": 16.41011211011211,
+        "boundary_edge_auc_hz_s": 18.153813535697367,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.896,
+            "drawn_boundary_edge_s": 0.957864291014129
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.72,
+            "drawn_boundary_edge_s": 0.8313843876330611
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.896,
+            "drawn_boundary_edge_s": 1.0017584539199058
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.728,
+            "drawn_boundary_edge_s": 0.8254744090521523
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.672,
+            "drawn_boundary_edge_s": 0.7183982182605968
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.616,
+            "drawn_boundary_edge_s": 0.698478346121052
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.56,
+            "drawn_boundary_edge_s": 0.5986651818838307
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.504,
+            "drawn_boundary_edge_s": 0.5714822831899516
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.448,
+            "drawn_boundary_edge_s": 0.47893214550706453
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.448,
+            "drawn_boundary_edge_s": 0.5008792269599529
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.384,
+            "drawn_boundary_edge_s": 0.4072935059634514
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.35777087639996635
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.256,
+            "drawn_boundary_edge_s": 0.2862167011199731
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.216,
+            "drawn_boundary_edge_s": 0.23879698490558876
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.128,
+            "drawn_boundary_edge_s": 0.14310835055998652
+          }
+        ]
+      },
+      "M3": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 56.27162775641582,
+          "control_dt_ms": 16.0,
+          "control_hz": 62.5,
+          "horizon_s": 0.64,
+          "horizon_steps": 40.0,
+          "running_mean": 49.69394515615995,
+          "terminal_mean": 154.9368667602539,
+          "running_se": 0.06663126107824183,
+          "terminal_se": 0.488409037797436,
+          "avg_mean": 51.39141163364534,
+          "avg_se": 0.06157077372769403,
+          "avg_lo": 51.25212886683821,
+          "avg_hi": 51.53069440045247,
+          "file": "cl_M3_onM5_T0.1_meancost_dt16_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.21036336068407735,
+        "independent_component_se": 0.0695263411918771,
+        "auc_hz_s": 21.143314324564326,
+        "boundary_edge_auc_hz_s": 23.006325316279284,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 1.28,
+            "drawn_boundary_edge_s": 1.4310835055998654
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 1.08,
+            "drawn_boundary_edge_s": 1.193984924527944
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 1.12,
+            "drawn_boundary_edge_s": 1.1746659099505699
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 1.04,
+            "drawn_boundary_edge_s": 1.1392629196107456
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.864,
+            "drawn_boundary_edge_s": 0.9551879396223552
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.88,
+            "drawn_boundary_edge_s": 0.9639917012090924
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.8,
+            "drawn_boundary_edge_s": 0.8390470785361213
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.648,
+            "drawn_boundary_edge_s": 0.7163909547167664
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.64,
+            "drawn_boundary_edge_s": 0.7010848736066126
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.56,
+            "drawn_boundary_edge_s": 0.5873329549752849
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.432,
+            "drawn_boundary_edge_s": 0.4775939698111776
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.44,
+            "drawn_boundary_edge_s": 0.4783304297240559
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.3505424368033064
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.264,
+            "drawn_boundary_edge_s": 0.28699825783443356
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.16,
+            "drawn_boundary_edge_s": 0.17527121840165316
+          }
+        ]
+      },
+      "M4": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 56.1879999031786,
+          "control_dt_ms": 16.0,
+          "control_hz": 62.5,
+          "horizon_s": 0.64,
+          "horizon_steps": 40.0,
+          "running_mean": 49.49612242276551,
+          "terminal_mean": 156.566162109375,
+          "running_se": 0.07704298189877726,
+          "terminal_se": 0.5413779837581074,
+          "avg_mean": 51.22305854674308,
+          "avg_se": 0.07317731588290527,
+          "avg_lo": 51.05751995746422,
+          "avg_hi": 51.38859713602194,
+          "file": "cl_M4_onM5_T0.1_meancost_dt16_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.2399332552452762,
+        "independent_component_se": 0.07976050233955873,
+        "auc_hz_s": 11.039061632811633,
+        "boundary_edge_auc_hz_s": 12.042890727815497,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.64,
+            "drawn_boundary_edge_s": 0.7010848736066126
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.6,
+            "drawn_boundary_edge_s": 0.6572670690061994
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.56,
+            "drawn_boundary_edge_s": 0.6134492644057861
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.52,
+            "drawn_boundary_edge_s": 0.5696314598053728
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.48,
+            "drawn_boundary_edge_s": 0.5258136552049594
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.44,
+            "drawn_boundary_edge_s": 0.4819958506045462
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.4,
+            "drawn_boundary_edge_s": 0.43817804600413296
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.36,
+            "drawn_boundary_edge_s": 0.39436024140371956
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.3505424368033064
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.28,
+            "drawn_boundary_edge_s": 0.30672463220289303
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.24,
+            "drawn_boundary_edge_s": 0.2629068276024797
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.2,
+            "drawn_boundary_edge_s": 0.21908902300206645
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.16,
+            "drawn_boundary_edge_s": 0.17527121840165316
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.144,
+            "drawn_boundary_edge_s": 0.15553777676178865
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.096,
+            "drawn_boundary_edge_s": 0.10369185117452576
+          }
+        ]
+      }
+    },
+    "n_starts": [
+      10.0
+    ],
+    "repeats": [
+      1.0
+    ],
+    "settings": {
+      "world": [
+        "M5"
+      ],
+      "temperature": [
+        0.1
+      ],
+      "noise_sigma": [
+        0.05
+      ],
+      "sigma_scaling": [
+        "none"
+      ]
+    }
+  },
+  "async": {
+    "rows": 995,
+    "models": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M6"
+    ],
+    "periods": [
+      16.0,
+      24.0,
+      32.0,
+      40.0,
+      48.0,
+      56.0,
+      64.0,
+      72.0,
+      80.0,
+      88.0,
+      96.0,
+      104.0,
+      112.0,
+      120.0,
+      128.0
+    ],
+    "per_model": {
+      "M1": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 59.54280021488667,
+          "control_dt_ms": 40.0,
+          "control_hz": 25.0,
+          "horizon_s": 0.16,
+          "horizon_steps": 4.0,
+          "running_mean": 53.39419512748718,
+          "terminal_mean": 151.7718765258789,
+          "running_se": 0.13243053282096695,
+          "terminal_se": 0.14438654644483226,
+          "avg_mean": 57.32930238342285,
+          "avg_se": 0.13061392915812234,
+          "avg_lo": 57.03383314801658,
+          "avg_hi": 57.624771618829115,
+          "file": "acl_M1_onM5_T0.1_meancost_dt40_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.30126907726024044,
+        "independent_component_se": 0.12448115491825643,
+        "auc_hz_s": 8.397915972915973,
+        "boundary_edge_auc_hz_s": 9.389155492385699,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.512,
+            "drawn_boundary_edge_s": 0.5724334022399462
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.48,
+            "drawn_boundary_edge_s": 0.5366563145999496
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.448,
+            "drawn_boundary_edge_s": 0.5008792269599529
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.416,
+            "drawn_boundary_edge_s": 0.46510213931995625
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.384,
+            "drawn_boundary_edge_s": 0.42932505167995966
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.352,
+            "drawn_boundary_edge_s": 0.39354796403996295
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.35777087639996635
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.288,
+            "drawn_boundary_edge_s": 0.3219937887599697
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.256,
+            "drawn_boundary_edge_s": 0.2862167011199731
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.224,
+            "drawn_boundary_edge_s": 0.2504396134799764
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.192,
+            "drawn_boundary_edge_s": 0.2146625258399798
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.16,
+            "drawn_boundary_edge_s": 0.17888543819998315
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.128,
+            "drawn_boundary_edge_s": 0.14310835055998652
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.096,
+            "drawn_boundary_edge_s": 0.10733126291998991
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.064,
+            "drawn_boundary_edge_s": 0.07155417527999326
+          }
+        ]
+      },
+      "M2": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 58.12495880534009,
+          "control_dt_ms": 24.0,
+          "control_hz": 41.667,
+          "horizon_s": 0.192,
+          "horizon_steps": 8.0,
+          "running_mean": 51.871031905383596,
+          "terminal_mean": 151.9338623046875,
+          "running_se": 0.05323142694818416,
+          "terminal_se": 0.10672871117377074,
+          "avg_mean": 54.253480248224164,
+          "avg_se": 0.051928961356254785,
+          "avg_lo": 54.136008776335444,
+          "avg_hi": 54.370951720112885,
+          "file": "acl_M2_onM5_T0.1_meancost_dt24_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.12798155780062714,
+        "independent_component_se": 0.05034830252345453,
+        "auc_hz_s": 12.596873959373958,
+        "boundary_edge_auc_hz_s": 13.63614296570192,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.768,
+            "drawn_boundary_edge_s": 0.8295348093962062
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.72,
+            "drawn_boundary_edge_s": 0.8313843876330611
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.672,
+            "drawn_boundary_edge_s": 0.7258429582216804
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.624,
+            "drawn_boundary_edge_s": 0.6739970326344175
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.576,
+            "drawn_boundary_edge_s": 0.6221511070471546
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.528,
+            "drawn_boundary_edge_s": 0.5703051814598917
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.48,
+            "drawn_boundary_edge_s": 0.5184592558726289
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.432,
+            "drawn_boundary_edge_s": 0.46661333028536595
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.384,
+            "drawn_boundary_edge_s": 0.4147674046981031
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.336,
+            "drawn_boundary_edge_s": 0.36292147911084016
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.288,
+            "drawn_boundary_edge_s": 0.3110755535235773
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.24,
+            "drawn_boundary_edge_s": 0.25922962793631443
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.192,
+            "drawn_boundary_edge_s": 0.20738370234905154
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.144,
+            "drawn_boundary_edge_s": 0.15553777676178865
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.096,
+            "drawn_boundary_edge_s": 0.10369185117452576
+          }
+        ]
+      },
+      "M6": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 57.67759999996279,
+          "control_dt_ms": 24.0,
+          "control_hz": 41.667,
+          "horizon_s": 0.216,
+          "horizon_steps": 9.0,
+          "running_mean": 51.3970805842702,
+          "terminal_mean": 151.88539123535156,
+          "running_se": 0.09711204444580922,
+          "terminal_se": 0.11445618760705985,
+          "avg_mean": 53.789659409295936,
+          "avg_se": 0.09419059796582482,
+          "avg_lo": 53.5765854734393,
+          "avg_hi": 54.00273334515257,
+          "file": "acl_M6_onM5_T0.1_meancost_dt24_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.2221349055423687,
+        "independent_component_se": 0.09132314670096368,
+        "auc_hz_s": 14.629388666888667,
+        "boundary_edge_auc_hz_s": 15.80169500838775,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.896,
+            "drawn_boundary_edge_s": 0.957864291014129
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.72,
+            "drawn_boundary_edge_s": 0.8313843876330611
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.784,
+            "drawn_boundary_edge_s": 0.8381312546373629
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.728,
+            "drawn_boundary_edge_s": 0.8254744090521523
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.672,
+            "drawn_boundary_edge_s": 0.7183982182605968
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.616,
+            "drawn_boundary_edge_s": 0.698478346121052
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.56,
+            "drawn_boundary_edge_s": 0.5986651818838307
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.504,
+            "drawn_boundary_edge_s": 0.5714822831899516
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.448,
+            "drawn_boundary_edge_s": 0.47893214550706453
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.392,
+            "drawn_boundary_edge_s": 0.4190656273186814
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.336,
+            "drawn_boundary_edge_s": 0.35919910913029846
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.28,
+            "drawn_boundary_edge_s": 0.2993325909419153
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.224,
+            "drawn_boundary_edge_s": 0.23946607275353224
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.168,
+            "drawn_boundary_edge_s": 0.1795995545651492
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.112,
+            "drawn_boundary_edge_s": 0.11973303637676612
+          }
+        ]
+      },
+      "M3": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 57.412303704168735,
+          "control_dt_ms": 24.0,
+          "control_hz": 41.667,
+          "horizon_s": 0.264,
+          "horizon_steps": 11.0,
+          "running_mean": 51.045607878522176,
+          "terminal_mean": 152.9127410888672,
+          "running_se": 0.0639344627641575,
+          "terminal_se": 0.16731056864542804,
+          "avg_mean": 53.47101581210181,
+          "avg_se": 0.06257540932166512,
+          "avg_lo": 53.32946040168978,
+          "avg_hi": 53.61257122251384,
+          "file": "acl_M3_onM5_T0.1_meancost_dt24_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.15924561529043757,
+        "independent_component_se": 0.0608438806621697,
+        "auc_hz_s": 20.18498099123099,
+        "boundary_edge_auc_hz_s": 21.94689453897444,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 1.28,
+            "drawn_boundary_edge_s": 1.4310835055998654
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 1.08,
+            "drawn_boundary_edge_s": 1.193984924527944
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 1.12,
+            "drawn_boundary_edge_s": 1.1746659099505699
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 1.04,
+            "drawn_boundary_edge_s": 1.1392629196107456
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.864,
+            "drawn_boundary_edge_s": 0.9551879396223552
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.88,
+            "drawn_boundary_edge_s": 0.9639917012090924
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.8,
+            "drawn_boundary_edge_s": 0.8390470785361213
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.648,
+            "drawn_boundary_edge_s": 0.7163909547167664
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.64,
+            "drawn_boundary_edge_s": 0.7010848736066126
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.56,
+            "drawn_boundary_edge_s": 0.5873329549752849
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.432,
+            "drawn_boundary_edge_s": 0.4775939698111776
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.4,
+            "drawn_boundary_edge_s": 0.41952353926806063
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.3505424368033064
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.216,
+            "drawn_boundary_edge_s": 0.23879698490558876
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.16,
+            "drawn_boundary_edge_s": 0.17527121840165316
+          }
+        ]
+      },
+      "M4": {
+        "rows": 199,
+        "min": {
+          "whole_cost": 58.66725677106438,
+          "control_dt_ms": 24.0,
+          "control_hz": 41.667,
+          "horizon_s": 0.168,
+          "horizon_steps": 7.0,
+          "running_mean": 52.406440669734295,
+          "terminal_mean": 152.57949829101562,
+          "running_se": 0.07082942658548838,
+          "terminal_se": 0.14936429519804215,
+          "avg_mean": 54.791513470241,
+          "avg_se": 0.06878453812906005,
+          "avg_lo": 54.63591203462258,
+          "avg_hi": 54.94711490585942,
+          "file": "acl_M4_onM5_T0.1_meancost_dt24_goalS_seeds10.json"
+        },
+        "component_ci_linear_halfwidth": 0.17133093315983672,
+        "independent_component_se": 0.06705558033168714,
+        "auc_hz_s": 10.497394966144967,
+        "boundary_edge_auc_hz_s": 11.499320035997556,
+        "nonmonotonic_feasibility_periods": [],
+        "boundary": [
+          {
+            "period_ms": 128.0,
+            "frequency_hz": 7.8125,
+            "last_feasible_horizon_s": 0.64,
+            "drawn_boundary_edge_s": 0.7010848736066126
+          },
+          {
+            "period_ms": 120.0,
+            "frequency_hz": 8.333333333333334,
+            "last_feasible_horizon_s": 0.6,
+            "drawn_boundary_edge_s": 0.6572670690061994
+          },
+          {
+            "period_ms": 112.0,
+            "frequency_hz": 8.928571428571429,
+            "last_feasible_horizon_s": 0.56,
+            "drawn_boundary_edge_s": 0.6134492644057861
+          },
+          {
+            "period_ms": 104.0,
+            "frequency_hz": 9.615384615384615,
+            "last_feasible_horizon_s": 0.52,
+            "drawn_boundary_edge_s": 0.5696314598053728
+          },
+          {
+            "period_ms": 96.0,
+            "frequency_hz": 10.416666666666666,
+            "last_feasible_horizon_s": 0.48,
+            "drawn_boundary_edge_s": 0.5258136552049594
+          },
+          {
+            "period_ms": 88.0,
+            "frequency_hz": 11.363636363636363,
+            "last_feasible_horizon_s": 0.44,
+            "drawn_boundary_edge_s": 0.4819958506045462
+          },
+          {
+            "period_ms": 80.0,
+            "frequency_hz": 12.5,
+            "last_feasible_horizon_s": 0.4,
+            "drawn_boundary_edge_s": 0.43817804600413296
+          },
+          {
+            "period_ms": 72.0,
+            "frequency_hz": 13.88888888888889,
+            "last_feasible_horizon_s": 0.36,
+            "drawn_boundary_edge_s": 0.39436024140371956
+          },
+          {
+            "period_ms": 64.0,
+            "frequency_hz": 15.625,
+            "last_feasible_horizon_s": 0.32,
+            "drawn_boundary_edge_s": 0.3505424368033064
+          },
+          {
+            "period_ms": 56.0,
+            "frequency_hz": 17.857142857142858,
+            "last_feasible_horizon_s": 0.28,
+            "drawn_boundary_edge_s": 0.30672463220289303
+          },
+          {
+            "period_ms": 48.0,
+            "frequency_hz": 20.833333333333332,
+            "last_feasible_horizon_s": 0.24,
+            "drawn_boundary_edge_s": 0.2629068276024797
+          },
+          {
+            "period_ms": 40.0,
+            "frequency_hz": 25.0,
+            "last_feasible_horizon_s": 0.2,
+            "drawn_boundary_edge_s": 0.21908902300206645
+          },
+          {
+            "period_ms": 32.0,
+            "frequency_hz": 31.25,
+            "last_feasible_horizon_s": 0.16,
+            "drawn_boundary_edge_s": 0.17527121840165316
+          },
+          {
+            "period_ms": 24.0,
+            "frequency_hz": 41.666666666666664,
+            "last_feasible_horizon_s": 0.12,
+            "drawn_boundary_edge_s": 0.1314534138012399
+          },
+          {
+            "period_ms": 16.0,
+            "frequency_hz": 62.5,
+            "last_feasible_horizon_s": 0.08,
+            "drawn_boundary_edge_s": 0.08763560920082657
+          }
+        ]
+      }
+    },
+    "n_starts": [
+      10.0
+    ],
+    "repeats": [
+      1.0
+    ],
+    "settings": {
+      "world": [
+        "M5"
+      ],
+      "temperature": [
+        0.1
+      ],
+      "noise_sigma": [
+        0.05
+      ],
+      "sigma_scaling": [
+        "none"
+      ]
+    }
+  },
+  "colour_scale": {
+    "min": 55.90946817476241,
+    "p95": 63.887698007225985,
+    "max": 81.21237926781177,
+    "saturated_cells": 110,
+    "cells": 2189
+  },
+  "shared_grid_equal": false
+}

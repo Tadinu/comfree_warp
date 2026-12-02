@@ -1,0 +1,90 @@
+{
+  "source": "Current Overleaf compiled Fig. 6, page 6; read-only AX and screenshot inspection on 2026-12-02",
+  "user_authorized_reuse_of_displayed_errors": true,
+  "all_ten_minimum_means_match_current_preview_to_two_decimals": true,
+  "uncertainty_type": "retained from existing manuscript display; not reclassified as SE or CI",
+  "entries": [
+    {
+      "source_model": "M1",
+      "paper_label": "M1 Stiff MuJoCo",
+      "sync": {
+        "minimum_cost_display": "57.17",
+        "uncertainty_display": "0.53"
+      },
+      "async": {
+        "minimum_cost_display": "59.54",
+        "uncertainty_display": "0.13"
+      },
+      "sync_auc_display_hz_s": "8.6"
+    },
+    {
+      "source_model": "M2",
+      "paper_label": "M2 MuJoCo",
+      "sync": {
+        "minimum_cost_display": "56.04",
+        "uncertainty_display": "0.11"
+      },
+      "async": {
+        "minimum_cost_display": "58.12",
+        "uncertainty_display": "0.06"
+      },
+      "sync_auc_display_hz_s": "13.4"
+    },
+    {
+      "source_model": "M6",
+      "paper_label": "M3 ComFreeV2",
+      "sync": {
+        "minimum_cost_display": "56.06",
+        "uncertainty_display": "0.13"
+      },
+      "async": {
+        "minimum_cost_display": "57.68",
+        "uncertainty_display": "0.10"
+      },
+      "sync_auc_display_hz_s": "16.4"
+    },
+    {
+      "source_model": "M3",
+      "paper_label": "M4 ComFree",
+      "sync": {
+        "minimum_cost_display": "56.27",
+        "uncertainty_display": "0.09"
+      },
+      "async": {
+        "minimum_cost_display": "57.41",
+        "uncertainty_display": "0.07"
+      },
+      "sync_auc_display_hz_s": "21.1"
+    },
+    {
+      "source_model": "M4",
+      "paper_label": "M5 XPBD",
+      "sync": {
+        "minimum_cost_display": "56.19",
+        "uncertainty_display": "0.11"
+      },
+      "async": {
+        "minimum_cost_display": "58.67",
+        "uncertainty_display": "0.08"
+      },
+      "sync_auc_display_hz_s": "11.0"
+    }
+  ],
+  "recommended_auc_layout": {
+    "location": "Sync panel lower-left unsampled whitespace, below minimum cost",
+    "text": "Sync AUC: value Hz*s",
+    "font_pt": 5.0,
+    "minimum_cost_font_pt": 5.4,
+    "axes_fraction_baselines": {
+      "minimum_cost": [
+        0.035,
+        0.2
+      ],
+      "sync_auc": [
+        0.035,
+        0.04
+      ]
+    },
+    "annotation_fit_check": "both lines fit under sampled cells for all five Sync models at 38.85x14.04mm; Sync/Async sample grids identical"
+  }
+}

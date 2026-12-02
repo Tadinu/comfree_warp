@@ -1,0 +1,25 @@
+{
+  "repository": "yifanzhu95/contact_model_study",
+  "commit": "7f54bdf5b439eb8d4d8738dd8308c87b98acec18",
+  "source_files": {
+    "sync": {
+      "url": "https://github.com/yifanzhu95/contact_model_study/blob/main/paper_res/Sync_period_sweep_summary.csv",
+      "git_blob_sha": "78b1028c44a308fa3ba836218f3ad13a46b76b45"
+    },
+    "async": {
+      "url": "https://github.com/yifanzhu95/contact_model_study/blob/main/paper_res/Async_period_sweep_summary.csv",
+      "git_blob_sha": "1bf43b3f8f5ca2a4af50963130ae796f5a323f62"
+    }
+  },
+  "models": {
+    "M1": "M1 Stiff MuJoCo",
+    "M2": "M2 MuJoCo",
+    "M6": "M3 ComFreeV2",
+    "M3": "M4 ComFree",
+    "M4": "M5 XPBD"
+  },
+  "normalized_csv_sha256": {
+    "Sync_period_sweep_summary.csv": "137bd0ff016740e3bf7df9f765f494baf0b63795b3328973641fb1f736a84b25",
+    "Async_period_sweep_summary.csv": "41a0da09de7586492277efc31df94e6793c506e827c1733af881d45981a80419"
+  }
+}
